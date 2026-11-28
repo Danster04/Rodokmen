@@ -3,7 +3,7 @@
 2 VERS AIO64-6.0.8--1
 2 NAME Gramps
 1 DATE 28 NOV 2026
-2 TIME 16:40:01
+2 TIME 16:59:28
 1 SUBM @SUBM@
 1 FILE D:\RODOKMEN_zdroje\GED\dnes.ged
 1 COPR Copyright (c) 2026 .
@@ -169,9 +169,10 @@
 1 FAMC @F0006@
 2 PEDI birth
 1 FAMS @F0005@
+1 OBJE @O0015@
 1 CHAN
-2 DATE 11 OCT 2026
-3 TIME 14:31:47
+2 DATE 28 NOV 2026
+3 TIME 16:58:59
 0 @I0009@ INDI
 1 NAME Marie /Malá/
 2 TYPE birth
@@ -238,8 +239,8 @@
 1 OCCU Podruh
 1 FAMS @F0006@
 1 CHAN
-2 DATE 9 OCT 2026
-3 TIME 12:25:46
+2 DATE 28 NOV 2026
+3 TIME 16:57:38
 0 @I0018@ INDI
 1 NAME Anna /Königsmarková-Brabcová/
 2 TYPE birth
@@ -459,4 +460,18 @@
 1 CHAN
 2 DATE 9 OCT 2026
 3 TIME 17:59:10
+0 @O0014@ OBJE
+1 FILE D:\RODOKMEN_zdroje\Martin Hrdlička\1800 Martin Hrdlička-narození.jpg
+2 FORM jpg
+2 TITL 1800 Martin Hrdlička-narození
+1 CHAN
+2 DATE 28 NOV 2026
+3 TIME 16:57:05
+0 @O0015@ OBJE
+1 FILE D:\RODOKMEN_zdroje\Martin Hrdlička\1800 Martin Hrdlička-narození.jpg
+2 FORM jpg
+2 TITL 1800 Martin Hrdlička-narození
+1 CHAN
+2 DATE 28 NOV 2026
+3 TIME 16:57:55
 0 TRLR
