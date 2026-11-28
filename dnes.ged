@@ -3,7 +3,7 @@
 2 VERS AIO64-6.0.8--1
 2 NAME Gramps
 1 DATE 28 NOV 2026
-2 TIME 15:12:02
+2 TIME 15:38:02
 1 SUBM @SUBM@
 1 FILE D:\RODOKMEN_zdroje\GED\Untitled_1.ged
 1 COPR Copyright (c) 2026 .
@@ -235,10 +235,13 @@
 2 DATE 9 OCT 2026
 3 TIME 12:25:46
 0 @I0018@ INDI
-1 NAME Anna /Hrdličková (Königsmarková?Brabcová)/
-2 TYPE married
+1 NAME Anna /Königsmarková-Brabcová/
+2 TYPE birth
 2 GIVN Anna
-2 SURN Hrdličková, 
+2 SURN Königsmarková-Brabcová
+1 NAME  /Hrdličková/
+2 TYPE married
+2 SPFX Hrdličková
 1 SEX F
 1 BIRT
 2 DATE 17 MAR 1773
@@ -246,7 +249,7 @@
 1 FAMS @F0006@
 1 CHAN
 2 DATE 28 NOV 2026
-3 TIME 00:29:25
+3 TIME 15:37:04
 0 @I0019@ INDI
 1 NAME Barbora /Hrdličková/
 2 TYPE birth
