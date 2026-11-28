@@ -2,10 +2,10 @@
 1 SOUR Gramps
 2 VERS AIO64-6.0.8--1
 2 NAME Gramps
-1 DATE 10 OCT 2026
-2 TIME 17:41:22
+1 DATE 28 NOV 2026
+2 TIME 15:12:02
 1 SUBM @SUBM@
-1 FILE D:\_TEST\fff.ged
+1 FILE D:\RODOKMEN_zdroje\GED\Untitled_1.ged
 1 COPR Copyright (c) 2026 .
 1 GEDC
 2 VERS 5.5.1
@@ -29,10 +29,10 @@
 2 DATE 4 OCT 2026
 3 TIME 12:10:11
 0 @I0001@ INDI
-1 NAME Věra /Štěrbová/
+1 NAME Věra /Štěrbová (Hrdličková)/
 2 TYPE married
 2 GIVN Věra
-2 SURN Štěrbová
+2 SURN Štěrbová, 
 1 NAME  /Hrdličková/
 2 TYPE birth
 2 SPFX Hrdličková
@@ -44,8 +44,8 @@
 2 PEDI birth
 1 FAMS @F0000@
 1 CHAN
-2 DATE 5 OCT 2026
-3 TIME 09:24:51
+2 DATE 28 NOV 2026
+3 TIME 00:19:27
 0 @I0002@ INDI
 1 NAME Věra /Hrdličková/
 2 TYPE birth
@@ -54,7 +54,7 @@
 1 SEX F
 1 BIRT
 2 DATE 5 JAN 1926
-2 PLAC Lužany
+2 PLAC Lužany čp. 43
 1 DEAT
 2 DATE 17 NOV 2015
 2 PLAC Plzeň
@@ -69,10 +69,10 @@
 2 DATE 9 OCT 2026
 3 TIME 15:30:53
 0 @I0003@ INDI
-1 NAME Karolína /Hrdličková/
+1 NAME Karolína /Hrdličková (Kolářová)/
 2 TYPE married
 2 GIVN Karolína
-2 SURN Hrdličková
+2 SURN Hrdličková, 
 1 NAME  /Kolářová/
 2 TYPE birth
 2 SPFX Kolářová
@@ -85,8 +85,8 @@
 2 PLAC Přeštice čp. 181
 1 FAMS @F0002@
 1 CHAN
-2 DATE 4 OCT 2026
-3 TIME 23:32:11
+2 DATE 28 NOV 2026
+3 TIME 00:18:54
 0 @I0004@ INDI
 1 NAME Václav /Hrdlička/
 2 TYPE birth
@@ -166,13 +166,13 @@
 2 PEDI birth
 1 FAMS @F0005@
 1 CHAN
-2 DATE 9 OCT 2026
-3 TIME 12:38:03
+2 DATE 11 OCT 2026
+3 TIME 14:31:47
 0 @I0009@ INDI
-1 NAME Marie /Hrdličková/
+1 NAME Marie /Hrdličková (Malá)/
 2 TYPE married
 2 GIVN Marie
-2 SURN Hrdličková
+2 SURN Hrdličková, 
 1 NAME  /Malá/
 2 TYPE birth
 2 SPFX Malá
@@ -184,13 +184,13 @@
 2 DATE 27 FEB 1975
 1 FAMS @F0003@
 1 CHAN
-2 DATE 5 OCT 2026
-3 TIME 09:32:35
+2 DATE 28 NOV 2026
+3 TIME 00:17:29
 0 @I0015@ INDI
-1 NAME Alžběta /Hrdličková/
+1 NAME Alžběta /Hrdličková (Samková)/
 2 TYPE married
 2 GIVN Alžběta
-2 SURN Hrdličková
+2 SURN Hrdličková, 
 1 NAME  /Samková/
 2 TYPE birth
 2 SPFX Samková
@@ -203,8 +203,8 @@
 2 PLAC Přeštive čp. 207
 1 FAMS @F0005@
 1 CHAN
-2 DATE 9 OCT 2026
-3 TIME 16:07:51
+2 DATE 28 NOV 2026
+3 TIME 00:17:50
 0 @I0016@ INDI
 1 NAME Barbora /Hrdličková/
 2 TYPE birth
@@ -226,7 +226,8 @@
 2 SURN Hrdlička
 1 SEX M
 1 BIRT
-2 PLAC Pohořsko čp. 7
+2 DATE 8 JAN 1775
+2 PLAC Zelené čp. 13
 1 OCCU Podruh
 1 OCCU Podruh
 1 FAMS @F0006@
@@ -234,15 +235,18 @@
 2 DATE 9 OCT 2026
 3 TIME 12:25:46
 0 @I0018@ INDI
-1 NAME Anna /Hrdličková/
+1 NAME Anna /Hrdličková (Königsmarková?Brabcová)/
 2 TYPE married
 2 GIVN Anna
-2 SURN Hrdličková
+2 SURN Hrdličková, 
 1 SEX F
+1 BIRT
+2 DATE 17 MAR 1773
+2 PLAC Lužany čp. 9
 1 FAMS @F0006@
 1 CHAN
-2 DATE 7 OCT 2026
-3 TIME 13:04:05
+2 DATE 28 NOV 2026
+3 TIME 00:29:25
 0 @I0019@ INDI
 1 NAME Barbora /Hrdličková/
 2 TYPE birth
@@ -277,8 +281,19 @@
 1 FAMC @F0006@
 2 PEDI birth
 1 CHAN
-2 DATE 9 OCT 2026
-3 TIME 12:22:54
+2 DATE 11 OCT 2026
+3 TIME 14:31:47
+0 @I0022@ INDI
+1 NAME Josef /Hrdlička/
+2 TYPE birth
+2 GIVN Josef
+2 SURN Hrdlička
+1 SEX M
+1 FAMC @F0006@
+2 PEDI birth
+1 CHAN
+2 DATE 11 OCT 2026
+3 TIME 14:31:47
 0 @F0000@ FAM
 1 WIFE @I0001@
 1 CHIL @I0000@
@@ -332,9 +347,10 @@
 1 MARR Y
 1 CHIL @I0007@
 1 CHIL @I0021@
+1 CHIL @I0022@
 1 CHAN
-2 DATE 7 OCT 2026
-3 TIME 19:34:02
+2 DATE 11 OCT 2026
+3 TIME 14:31:47
 0 @O0000@ OBJE
 1 FILE D:\RODOKMEN_zdroje\Věra Hrdličková_1926\Video_Luzany_titulek.mp4
 2 FORM mp4
