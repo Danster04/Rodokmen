@@ -3,9 +3,9 @@
 2 VERS AIO64-6.0.8--1
 2 NAME Gramps
 1 DATE 28 NOV 2026
-2 TIME 15:46:14
+2 TIME 16:07:46
 1 SUBM @SUBM@
-1 FILE D:\RODOKMEN_zdroje\GED\Untitled_1.ged
+1 FILE D:\RODOKMEN_zdroje\GED\dnes.ged
 1 COPR Copyright (c) 2026 .
 1 GEDC
 2 VERS 5.5.1
@@ -29,13 +29,14 @@
 2 DATE 4 OCT 2026
 3 TIME 12:10:11
 0 @I0001@ INDI
-1 NAME Věra /Štěrbová (Hrdličková)/
+1 NAME Věra /Hrdličková/
+2 TYPE birth
+2 GIVN Věra
+2 SURN Hrdličková
+1 NAME Věra /Štěrbová/
 2 TYPE married
 2 GIVN Věra
-2 SURN Štěrbová, 
-1 NAME  /Hrdličková/
-2 TYPE birth
-2 SPFX Hrdličková
+2 SURN Štěrbová
 1 SEX F
 1 BIRT
 2 DATE 3 MAR 1946
@@ -45,7 +46,7 @@
 1 FAMS @F0000@
 1 CHAN
 2 DATE 28 NOV 2026
-3 TIME 00:19:27
+3 TIME 16:07:07
 0 @I0002@ INDI
 1 NAME Věra /Hrdličková/
 2 TYPE birth
@@ -69,13 +70,14 @@
 2 DATE 9 OCT 2026
 3 TIME 15:30:53
 0 @I0003@ INDI
-1 NAME Karolína /Hrdličková (Kolářová)/
+1 NAME Karolína /Kolářová/
+2 TYPE birth
+2 GIVN Karolína
+2 SURN Kolářová
+1 NAME Karolína /Hrdličková/
 2 TYPE married
 2 GIVN Karolína
-2 SURN Hrdličková, 
-1 NAME  /Kolářová/
-2 TYPE birth
-2 SPFX Kolářová
+2 SURN Hrdličková
 1 SEX F
 1 BIRT
 2 DATE 28 NOV 1904
@@ -86,7 +88,7 @@
 1 FAMS @F0002@
 1 CHAN
 2 DATE 28 NOV 2026
-3 TIME 00:18:54
+3 TIME 16:03:02
 0 @I0004@ INDI
 1 NAME Václav /Hrdlička/
 2 TYPE birth
@@ -169,13 +171,14 @@
 2 DATE 11 OCT 2026
 3 TIME 14:31:47
 0 @I0009@ INDI
-1 NAME Marie /Hrdličková (Malá)/
+1 NAME Marie /Malá/
+2 TYPE birth
+2 GIVN Marie
+2 SURN Malá
+1 NAME Marie /Hrdličková/
 2 TYPE married
 2 GIVN Marie
-2 SURN Hrdličková, 
-1 NAME  /Malá/
-2 TYPE birth
-2 SPFX Malá
+2 SURN Hrdličková
 1 SEX F
 1 BIRT
 2 DATE 7 MAR 1881
@@ -185,15 +188,16 @@
 1 FAMS @F0003@
 1 CHAN
 2 DATE 28 NOV 2026
-3 TIME 00:17:29
+3 TIME 16:06:25
 0 @I0015@ INDI
-1 NAME Alžběta /Hrdličková (Samková)/
+1 NAME Alžběta /Samková/
+2 TYPE birth
+2 GIVN Alžběta
+2 SURN Samková
+1 NAME Alžběta /Hrdličková/
 2 TYPE married
 2 GIVN Alžběta
-2 SURN Hrdličková, 
-1 NAME  /Samková/
-2 TYPE birth
-2 SPFX Samková
+2 SURN Hrdličková
 1 SEX F
 1 BIRT
 2 DATE 1 JUN 1802
@@ -204,7 +208,7 @@
 1 FAMS @F0005@
 1 CHAN
 2 DATE 28 NOV 2026
-3 TIME 00:17:50
+3 TIME 16:04:37
 0 @I0016@ INDI
 1 NAME Barbora /Hrdličková/
 2 TYPE birth
@@ -239,8 +243,9 @@
 2 TYPE birth
 2 GIVN Anna
 2 SURN Königsmarková-Brabcová
-1 NAME  /Hrdličková/
+1 NAME Anna /Hrdličková/
 2 TYPE married
+2 GIVN Anna
 2 SPFX Hrdličková
 1 SEX F
 1 BIRT
@@ -249,7 +254,7 @@
 1 FAMS @F0006@
 1 CHAN
 2 DATE 28 NOV 2026
-3 TIME 15:37:04
+3 TIME 15:51:32
 0 @I0019@ INDI
 1 NAME Barbora /Hrdličková/
 2 TYPE birth
