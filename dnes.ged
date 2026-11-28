@@ -3,7 +3,7 @@
 2 VERS AIO64-6.0.8--1
 2 NAME Gramps
 1 DATE 28 NOV 2026
-2 TIME 16:07:46
+2 TIME 16:40:01
 1 SUBM @SUBM@
 1 FILE D:\RODOKMEN_zdroje\GED\dnes.ged
 1 COPR Copyright (c) 2026 .
@@ -159,7 +159,9 @@
 2 GIVN Martin
 2 SURN Hrdlička
 1 SEX M
-1 BIRT Y
+1 BIRT
+2 DATE 30 MAY 1800
+2 PLAC Zelené čp. 13
 1 DEAT
 2 DATE 11 MAY 1863
 2 PLAC Přeštice čp. 28
